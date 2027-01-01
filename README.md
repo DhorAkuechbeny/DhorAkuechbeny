@@ -2,9 +2,9 @@
 
 **IT Support & Networking | BCIT TSP Student | Aspiring Cybersecurity & Digital Forensics Professional**
 
-I'm a Technology Support Professional student at the British Columbia Institute of Technology (BCIT), with nearly two years of experience supporting students and staff at Naicouba Institute of Technology.
+I'm a Technology Support Professional student at the British Columbia Institute of Technology (BCIT), with nearly two years of experience supporting students and staff at Naicouba Institute of Technology (NIT).
 
-During my time at NIT, I maintained 50 classroom computers, supported 132 students and managed Starlink internet. These experiences strengthened my interest in troubleshooting and understanding how computer systems and networks operate.
+During my time at NIT, I maintained 50 classroom computers, supported 132 students and managed the institute's Starlink internet connection. These experiences strengthened my interest in troubleshooting and understanding how computer systems and networks operate.
 
 At BCIT, I'm expanding my practical knowledge through hands-on projects involving Windows, Linux, virtualization, networking and network security.
 
