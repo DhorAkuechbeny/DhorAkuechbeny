@@ -23,7 +23,7 @@ My long-term goal is to pursue a career in cybersecurity and digital forensics. 
 
 ## Featured BCIT projects
 
-### Network+ final project - Sharing files over a VPN
+### Networking final project - Sharing files over a VPN
 
 I could ping my Ubuntu server from Windows over OpenVPN, but I couldn't open the Samba share. I traced the problem to the firewall rules. The rule I had added for the local network didn't cover traffic arriving through the VPN.
 
